@@ -1,7 +1,7 @@
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/about.jsx'
-import Footer from './components/Footer'
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+import About from './components/About.jsx'
+import Footer from './components/Footer.jsx'
 import Carousel from './components/Carousel'
 
 function App() {
